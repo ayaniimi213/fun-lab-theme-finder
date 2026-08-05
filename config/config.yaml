@@ -1,0 +1,84 @@
+document:
+  source_pdf: data/source/research-themes-2026.pdf
+  title: 2026年度卒業研究テーマ一覧（情報システムコース）
+  boundary:
+    method: page_first_line
+    min_heading_font_size: 12.0
+    max_heading_y: 180
+    exclude_first_pages: 1
+  source_url: https://hope.fun.ac.jp/mod/page/view.php?id=125139
+  output_pdf_name: research-themes-2026.pdf
+preprocessing:
+  remove_page_numbers: true
+  page_number_bottom_ratio: 0.88
+  paragraph_gap_points: 10.0
+  remove_line_breaks_inside_paragraphs: true
+  join_across_pages: true
+  normalize_spaces: true
+  preserve_bullets: true
+normalization:
+  unicode_form: NFKC
+  lowercase_alphabet: true
+  normalize_hyphens: true
+  collapse_spaces: true
+  compact_for_substring: true
+  aliases_file: config/aliases.json
+chunking:
+  method: paragraph
+  min_chars: 40
+  max_chars: 600
+  overlap_chars: 0
+  sentences_per_chunk: 3
+  sentence_overlap: 1
+  prevent_crossing_laboratory_boundary: true
+morphological_analysis:
+  engine: mecab
+  dictionary: neologd
+  dictionary_path: null
+  target_pos:
+  - 名詞
+  - 動詞
+  - 形容詞
+  use_base_form: true
+  keep_surface_when_base_missing: true
+  min_term_length: 2
+  keep_single_ascii_term: false
+  stopwords_file: config/stopwords.txt
+search:
+  method: keyword
+  operator: or
+  use_substring_match: true
+  use_morpheme_match: true
+  result_order: document_order
+  allow_overlapping_results: true
+  page_size: 20
+embedding:
+  enabled: false
+  model_name: tohoku-nlp/bert-base-japanese-v3
+  tokenizer_name: tohoku-nlp/bert-base-japanese-v3
+  pooling: mean
+  normalize_embeddings: true
+  max_length: 512
+site:
+  index_output: docs/data/search-index.json
+  lexicon_output: docs/data/lexicon.json
+  metadata_output: docs/data/meta.json
+  glossary_source: config/glossary.json
+  glossary_output: docs/data/glossary.json
+  include_morpheme_details: false
+glossary:
+  candidate_output: work/glossary-candidates.json
+  review_csv_output: work/glossary-candidates.csv
+  known_terms_file: config/known_terms.txt
+  max_candidates: 80
+  min_frequency: 1
+  min_term_length: 3
+  contexts_per_term: 3
+  publish_statuses:
+  - approved
+  generation:
+    enabled: true
+    model_name: Qwen/Qwen3-4B
+    audience: 情報システムコースで研究室配属を予定している大学3年生
+    max_terms: 80
+    max_new_tokens: 256

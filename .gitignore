@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+docs/data/embeddings.npz
+data/source/*.pdf
+docs/data/*.pdf
+
+# Generated glossary candidates and review files
+work/

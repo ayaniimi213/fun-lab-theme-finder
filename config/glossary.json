@@ -1,0 +1,2640 @@
+[
+  {
+    "term": "LLM",
+    "aliases": [
+      "大規模言語モデル",
+      "Large Language Model"
+    ],
+    "description": "大量の文章を学習し、文章の生成や要約、質問応答などを行う言語モデルです。",
+    "status": "approved"
+  },
+  {
+    "term": "IoT",
+    "aliases": [
+      "Internet of Things"
+    ],
+    "description": "センサや家電などの機器をネットワークにつなぎ、情報を収集・活用する考え方です。",
+    "status": "approved"
+  },
+  {
+    "term": "AR",
+    "aliases": [
+      "拡張現実"
+    ],
+    "description": "現実の風景に、文字や画像などのデジタル情報を重ねて表示する技術です。",
+    "status": "approved"
+  },
+  {
+    "term": "MCI",
+    "aliases": [
+      "軽度認知障害"
+    ],
+    "description": "認知機能の低下が見られるものの、日常生活への影響が比較的小さい状態を指します。",
+    "status": "approved"
+  },
+  {
+    "term": "PHR",
+    "aliases": [
+      "パーソナルヘルスレコード"
+    ],
+    "description": "個人の健康・医療情報を本人が継続的に記録し、活用する仕組みです。",
+    "status": "approved"
+  },
+  {
+    "term": "LOD",
+    "aliases": [
+      "Linked Open Data"
+    ],
+    "description": "公開データを共通の形式で結び付け、コンピュータで横断的に利用しやすくする仕組みです。",
+    "status": "approved"
+  },
+  {
+    "term": "Wi-Fiセンシング",
+    "aliases": [
+      "WiFiセンシング"
+    ],
+    "description": "Wi-Fiの電波の変化を利用して、人や物の存在・動きなどを推定する技術です。",
+    "status": "approved"
+  },
+  {
+    "term": "デジタルツイン",
+    "aliases": [],
+    "description": "現実の人・物・環境の状態をデジタル空間に再現し、可視化や予測に利用する考え方です。",
+    "status": "approved"
+  },
+  {
+    "term": "セグメンテーション",
+    "aliases": [],
+    "description": "画像を領域ごとに分け、対象物や組織などが写っている範囲を識別する処理です。",
+    "status": "approved"
+  },
+  {
+    "term": "レジストレーション",
+    "aliases": [],
+    "description": "複数の画像やデータの位置・向きを合わせ、対応する場所を重ねる処理です。",
+    "status": "approved"
+  },
+  {
+    "term": "PBL",
+    "aliases": [
+      "Project Based Learning",
+      "課題解決型学習"
+    ],
+    "description": "実際の課題やプロジェクトへの取り組みを通して学ぶ教育方法です。",
+    "status": "approved"
+  },
+  {
+    "term": "データマイニング",
+    "aliases": [
+      "data mining"
+    ],
+    "description": "大量のデータから、役に立つ規則性や特徴的なパターンを見つける技術です。",
+    "status": "approved"
+  },
+  {
+    "term": "デザイン",
+    "aliases": [
+      "情報デザイン"
+    ],
+    "description": "製品やシステムの見た目や使いやすさを計画する作業です。研究ではユーザーの使い勝手を向上させるため、技術と人間の関わりを考慮した設計が求められます。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "「アプリのデザインは任せろ！"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "「アプリのデザインは任せろ！"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "また，ユーザの意思決定を支援するアプリケーション構築を含むため，アプリケーション開発技術，数理モデル，知識処理・AI 技術，情報デザインといった幅広い研究領域の要素が統合されます．"
+      }
+    ],
+    "candidateScore": 8.5315,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ロボット",
+    "aliases": [
+      "ロボット"
+    ],
+    "description": "人間が操作する機械で、自動的に動作する装置です。研究では、高齢者とコミュニケーションを取り、認知症の早期発見や進行を遅らせる目的で使用されています。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "我々はこれまで継続的に本テーマを検討してきたが、近年のロボット技術、音声コミュニケーション技術の向上により、認知症の高齢者がロボット/コンピュータとコミュニケーションをとることにより、軽度認知障害（MCI：Mild Cognitive Impairment）の早期発見と認知症進行を遅らせることができるのではないか、と考え、音声認識と解析、ロボット/コンピュータとの円滑なコミュニケーション法の検討を行っている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "我々はこれまで継続的に本テーマを検討してきたが、近年のロボット技術、音声コミュニケーション技術の向上により、認知症の高齢者がロボット/コンピュータとコミュニケーションをとることにより、軽度認知障害（MCI：Mild Cognitive Impairment）の早期発見と認知症進行を遅らせることができるのではないか、と考え、音声認識と解析、ロボット/コンピュータとの円滑なコミュニケーション法の検討を行っている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "我々はこれまで継続的に本テーマを検討してきたが、近年のロボット技術、音声コミュニケーション技術の向上により、認知症の高齢者がロボット/コンピュータとコミュニケーションをとることにより、軽度認知障害（MCI：Mild Cognitive Impairment）の早期発見と認知症進行を遅らせることができるのではないか、と考え、音声認識と解析、ロボット/コンピュータとの円滑なコミュニケーション法の検討を行っている。"
+      }
+    ],
+    "candidateScore": 8.5075,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "URL",
+    "aliases": [
+      "url",
+      "Uniform Resource Locator"
+    ],
+    "description": "インターネット上のリソースを指定するアドレスです。研究室訪問前に、関連する情報を確認するために使用されます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "研究室訪問前に、関連URL のページを必ず読んでください。"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "研究室訪問前に、関連URL のページを必ず読んでください。"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 11,
+        "endPage": 11,
+        "text": "研究室訪問前に、関連URL のページを必ず読んでください。"
+      }
+    ],
+    "candidateScore": 8.2927,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "センシング",
+    "aliases": [
+      "センシング",
+      "センシング技術"
+    ],
+    "description": "周囲の環境や状態を感知する技術です。IoTやスマートデバイスなどで、音声や動きなどを検出する際に使われます。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "」、「vim は甘え、漢は黙ってvi」、「emacs こそ至高」、「Kaggler です」、「AtCoder赤色目指してます」、「新しいアプリやサービスの案はたくさん持ってます」などという方々や、そもそもIoTセンシングに興味がある方は大歓迎です。"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "」、「vim は甘え、漢は黙ってvi」、「emacs こそ至高」、「Kaggler です」、「AtCoder赤色目指してます」、「新しいアプリやサービスの案はたくさん持ってます」などという方々や、そもそもIoTセンシングに興味がある方は大歓迎です。"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      }
+    ],
+    "candidateScore": 8.1983,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "コミュニケーション",
+    "aliases": [
+      "コメンテーション"
+    ],
+    "description": "人や機械間での情報のやり取りを指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "我々はこれまで継続的に本テーマを検討してきたが、近年のロボット技術、音声コミュニケーション技術の向上により、認知症の高齢者がロボット/コンピュータとコミュニケーションをとることにより、軽度認知障害（MCI：Mild Cognitive Impairment）の早期発見と認知症進行を遅らせることができるのではないか、と考え、音声認識と解析、ロボット/コンピュータとの円滑なコミュニケーション法の検討を行っている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "我々はこれまで継続的に本テーマを検討してきたが、近年のロボット技術、音声コミュニケーション技術の向上により、認知症の高齢者がロボット/コンピュータとコミュニケーションをとることにより、軽度認知障害（MCI：Mild Cognitive Impairment）の早期発見と認知症進行を遅らせることができるのではないか、と考え、音声認識と解析、ロボット/コンピュータとの円滑なコミュニケーション法の検討を行っている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "我々はこれまで継続的に本テーマを検討してきたが、近年のロボット技術、音声コミュニケーション技術の向上により、認知症の高齢者がロボット/コンピュータとコミュニケーションをとることにより、軽度認知障害（MCI：Mild Cognitive Impairment）の早期発見と認知症進行を遅らせることができるのではないか、と考え、音声認識と解析、ロボット/コンピュータとの円滑なコミュニケーション法の検討を行っている。"
+      }
+    ],
+    "candidateScore": 8.1748,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "HCI",
+    "aliases": [
+      "hci",
+      "Human Computer Interaction"
+    ],
+    "description": "人間とコンピュータの相互作用を研究する分野です。研究では、人間がシステムとどう関わるかを設計したり、新しいインタラクション方法を考案したりします。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "中小路久美代",
+        "startPage": 33,
+        "endPage": 33,
+        "text": "タスク支援システムや可視化システム、新たなエンターテイメント体験を生み出すMR (Mixed-Reality：複合現実) システムの機構など、システムづくりに興味がある方、人の観察に興味がある方、人とシステムとのインタラクション（HCI: Human Computer Interaction）のデザインに興味がある方、いずれも歓迎します。"
+      },
+      {
+        "teacher": "中小路久美代",
+        "startPage": 33,
+        "endPage": 33,
+        "text": "タスク支援システムや可視化システム、新たなエンターテイメント体験を生み出すMR (Mixed-Reality：複合現実) システムの機構など、システムづくりに興味がある方、人の観察に興味がある方、人とシステムとのインタラクション（HCI: Human Computer Interaction）のデザインに興味がある方、いずれも歓迎します。"
+      },
+      {
+        "teacher": "竹川佳成(コース外)",
+        "startPage": 87,
+        "endPage": 87,
+        "text": "この研究の一部は、モバイルHCI の注目若手研究者である池松香氏（LINE ヤフー研究所）および加藤邦拓氏（東京工科大学）と共同で進めています。"
+      }
+    ],
+    "candidateScore": 8.0036,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ict",
+    "aliases": [
+      "ict",
+      "情報通信技術",
+      "ITCT"
+    ],
+    "description": "情報技術と通信技術の統合的な分野です。医療や健康分野で実際に活用され、高齢者向けの医療支援システムなどに使われます。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "石榑康雄\nはじめに\n超高齢化社会の到来により、医療・健康分野におけるICT 活用（メディカルICT、ヘルステックなどと呼ばれるの分野）が急速に進展しています。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "石榑康雄\nはじめに\n超高齢化社会の到来により、医療・健康分野におけるICT 活用（メディカルICT、ヘルステックなどと呼ばれるの分野）が急速に進展しています。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "石榑康雄\nはじめに\n超高齢化社会の到来により、医療・健康分野におけるICT 活用（メディカルICT、ヘルステックなどと呼ばれるの分野）が急速に進展しています。"
+      }
+    ],
+    "candidateScore": 7.9711,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "サービス",
+    "aliases": [
+      "サービス"
+    ],
+    "description": "ある機能や機能群を提供するものである。研究では、マイナンバーカードを活用した健康情報の提供などに使われる。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "現在、マイナンバーカードを活用したパーソナルヘルスレコード（PHR）サービスが注目され、特に最近のスマートフォンには加速度センサ、GPS センサなどが組み込まれ、各種サービスに利用されている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "現在、マイナンバーカードを活用したパーソナルヘルスレコード（PHR）サービスが注目され、特に最近のスマートフォンには加速度センサ、GPS センサなどが組み込まれ、各種サービスに利用されている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "現在、マイナンバーカードを活用したパーソナルヘルスレコード（PHR）サービスが注目され、特に最近のスマートフォンには加速度センサ、GPS センサなどが組み込まれ、各種サービスに利用されている。"
+      }
+    ],
+    "candidateScore": 7.8984,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "キーワード",
+    "aliases": [
+      "キーワード"
+    ],
+    "description": "研究内容を表す重要な語句を指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "キーワード：ネットワークセキュリティ、省電力、自律分散、モバイルネットワーク"
+      }
+    ],
+    "candidateScore": 7.8752,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "インタラクション",
+    "aliases": [],
+    "description": "ユーザーとシステムや環境が相互作用する行為を指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 27,
+        "text": "テーマは大きく分けて，「日用品インタフェース」「マテリアルインタラクション」「プロトタイピング支援」「一芸研究」の4 つの観点でまとめています．"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 28,
+        "text": "こうした環境を想定して，ユーザが理解しやすい日常的な動作を活用して，仮想空間と現実空間のコンテンツをなめらかに連携できるようなインタラクション技術の開発に取り組みます．"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 28,
+        "endPage": 28,
+        "text": "実際の卒研テーマ例:「消極性コミュニケーションを支援するウェアラブルディスプレイ（2024）」「HidEye:片目を隠す動作によるHMD 用インタラクション手法の提案（2024，修士）」「多様な学習状況をフィードバックするペン型デバイス（2023）」「習慣的なゴミ捨てを楽しく支援するゴミ箱型デバイス(2022)」http://mobiquitous."
+      }
+    ],
+    "candidateScore": 7.8163,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "デバイス",
+    "aliases": [
+      "装置",
+      "機器"
+    ],
+    "description": "電子機器やセンサなどの物理的な装置を指す。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 8,
+        "text": "我々の研究室では、たくさんの生体デバイス（スキンイメージャ）に対して給電・通信を制御するプロトコルの研究を行っています（JST CRONOS 研究）。"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 8,
+        "text": "我々の研究室では、たくさんの生体デバイス（スキンイメージャ）に対して給電・通信を制御するプロトコルの研究を行っています（JST CRONOS 研究）。"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 9,
+        "endPage": 9,
+        "text": "そこで、ユーザが持つデバイスや日常生活で使用するモノに取り付けたセンサで取得したセンサデータを用いて以下のような研究をこれまでに行っています。"
+      }
+    ],
+    "candidateScore": 7.6966,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "sns",
+    "aliases": [
+      "sns",
+      "ソーシャルネットワークサービス"
+    ],
+    "description": "人やグループ之间の情報交換やコミュニケーションを可能にするインターネットサービスです。研究では観光地のイメージ分析や観光情報の収集に活用されることがあります。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "サブテーマ例：\n• 生成AI を活用した観光情報の収集- 分析- 提示等に関する研究\n• 観光客のみならず地域住民も対象とした観光情報支援とその評価\n• SNS を活用した観光地イメージの分析とその評価\n• IoT 等を活用した北海道新幹線車内の新たな楽しみの提供に関する研究\n• コロナ禍における混雑度などを踏まえた観光情報に関する研究\n• 地域で活用可能なICT 活用型防災教育教材の開発と実践に関する研究\n• タブレット端末やIoT "
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "サブテーマ例：\n• 生成AI を活用した観光情報の収集- 分析- 提示等に関する研究\n• 観光客のみならず地域住民も対象とした観光情報支援とその評価\n• SNS を活用した観光地イメージの分析とその評価\n• IoT 等を活用した北海道新幹線車内の新たな楽しみの提供に関する研究\n• コロナ禍における混雑度などを踏まえた観光情報に関する研究\n• 地域で活用可能なICT 活用型防災教育教材の開発と実践に関する研究\n• タブレット端末やIoT "
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "奥野拓\n観光行動を支援するアプリケーションに関する研究\n本研究では，Web API，オープンデータ，SNS など，現在利用可能な多様な情報源や技術を活用し，観光客にとって満足度の高い観光体験を実現するためのアプリケーション／システムを構築します．"
+      }
+    ],
+    "candidateScore": 7.5942,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "SEM",
+    "aliases": [
+      "sem",
+      "構造方程式モデリング"
+    ],
+    "description": "統計手法で複数の変数間の関係を分析します。研究では認知・感情・行動などの要因がどのように結びついているかを調べるのに使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "すべてのプロジェクトでは、構造方程式モデリング（SEM）などの高度な統計手法を用いて、認知・感情・行動・デザインを結びつけるメカニズムを明らかにします。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "すべてのプロジェクトでは、構造方程式モデリング（SEM）などの高度な統計手法を用いて、認知・感情・行動・デザインを結びつけるメカニズムを明らかにします。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "All projects employ advanced statistical techniques such as structural equation modeling (SEM) to uncover the mechanisms linking cognition, emotion, behavior, and design."
+      }
+    ],
+    "candidateScore": 7.5571,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ドローン",
+    "aliases": [
+      "ドローン"
+    ],
+    "description": "空気中を飛行する自律的な機械です。研究ではロボットやIoTと連携して、次世代のシステム開発に使われます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "松原克弥",
+        "startPage": 38,
+        "endPage": 38,
+        "text": "ロボットやドローン，モバイル機器やデジタルサイネージ，IoT(Internet of Things)等，これから進歩・普及が期待される次期システム向けのシステムソフトウェア技術・機能を実現することが目的です．"
+      },
+      {
+        "teacher": "松原克弥",
+        "startPage": 38,
+        "endPage": 38,
+        "text": "ロボットやドローン，モバイル機器やデジタルサイネージ，IoT(Internet of Things)等，これから進歩・普及が期待される次期システム向けのシステムソフトウェア技術・機能を実現することが目的です．"
+      },
+      {
+        "teacher": "山内翔(コース外)",
+        "startPage": 43,
+        "endPage": 43,
+        "text": "完全自動設計で生み出す変形ロボット\n車から人型へ，ドローンから車両へ．"
+      }
+    ],
+    "candidateScore": 7.5232,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "アルゴリズム",
+    "aliases": [
+      "アルゴリズム"
+    ],
+    "description": "計算や処理を行う手順を指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石尾隆",
+        "startPage": 3,
+        "endPage": 3,
+        "text": "ソフトウェア開発支援技術の基盤アルゴリズムの研究\nソフトウェア開発の大規模データを効率良く扱うには、軽量なデータ管理や、近似値を扱うアルゴリズムの活用が重要になっています。"
+      },
+      {
+        "teacher": "石尾隆",
+        "startPage": 3,
+        "endPage": 3,
+        "text": "ソフトウェア開発支援技術の基盤アルゴリズムの研究\nソフトウェア開発の大規模データを効率良く扱うには、軽量なデータ管理や、近似値を扱うアルゴリズムの活用が重要になっています。"
+      },
+      {
+        "teacher": "石尾隆",
+        "startPage": 3,
+        "endPage": 3,
+        "text": "ソフトウェア開発支援技術の基盤アルゴリズムの研究\nソフトウェア開発の大規模データを効率良く扱うには、軽量なデータ管理や、近似値を扱うアルゴリズムの活用が重要になっています。"
+      }
+    ],
+    "candidateScore": 7.5157,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "メカニズム",
+    "aliases": [],
+    "description": "ある現象や動作の仕組みを指す。研究では、創造性やコミュニケーションの理解にどのように関与するかを分析する。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "村井源(コース外)",
+        "startPage": 52,
+        "endPage": 52,
+        "text": "一方で、創造性のメカニズムや人間が作品を面白いと感じる仕組み、コミュニケーションの本質的な理解などはまだ十分に進んでいるとはいえません。"
+      },
+      {
+        "teacher": "村井源(コース外)",
+        "startPage": 52,
+        "endPage": 52,
+        "text": "一方で、創造性のメカニズムや人間が作品を面白いと感じる仕組み、コミュニケーションの本質的な理解などはまだ十分に進んでいるとはいえません。"
+      },
+      {
+        "teacher": "村井源(コース外)",
+        "startPage": 52,
+        "endPage": 52,
+        "text": "一方で、創造性のメカニズムや人間が作品を面白いと感じる仕組み、コミュニケーションの本質的な理解などはまだ十分に進んでいるとはいえません。"
+      }
+    ],
+    "candidateScore": 7.4321,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "プロジェクト",
+    "aliases": [],
+    "description": "研究活動の中心となるテーマや課題を指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石尾隆",
+        "startPage": 2,
+        "endPage": 3,
+        "text": "具体的なテーマの例：\n●ソフトウェアのライブラリが、どの機能で使われうるかを解析する技術の開発\n●実行環境の更新やライブラリの更新がソフトウェアに与える影響を可視化する技術の開発\n●プロジェクト間・プログラム間でのソースコード再利用の追跡技術の開発"
+      },
+      {
+        "teacher": "石尾隆",
+        "startPage": 2,
+        "endPage": 3,
+        "text": "具体的なテーマの例：\n●ソフトウェアのライブラリが、どの機能で使われうるかを解析する技術の開発\n●実行環境の更新やライブラリの更新がソフトウェアに与える影響を可視化する技術の開発\n●プロジェクト間・プログラム間でのソースコード再利用の追跡技術の開発"
+      },
+      {
+        "teacher": "中小路久美代",
+        "startPage": 34,
+        "endPage": 34,
+        "text": "その他、人とシステムとの相互作用に関わる多種多様な研究\n自分で興味をもてるトピックについて、研究ミーティングを重ねながら、研究課題として学究的価値のある側面を同定し、研究プロジェクトとして作り上げていきます。"
+      }
+    ],
+    "candidateScore": 7.4191,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ゲーミフィケーション",
+    "aliases": [],
+    "description": "ゲームの要素を応用したシステムやデザイン手法です。都市の生活環境改善にゲーム的システムを活用した研究が行われています。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 45,
+        "text": "研究室の主な研究方向1) 都市のゲーミフィケーション– 遊び心あるデザインやゲーム的システムが、都市の生活環境の改善にどのように貢献できるかを調査します。"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 45,
+        "text": "研究室の主な研究方向1) 都市のゲーミフィケーション– 遊び心あるデザインやゲーム的システムが、都市の生活環境の改善にどのように貢献できるかを調査します。"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 46,
+        "endPage": 46,
+        "text": "遊べるスマートシティ―都市のゲーミフィケーションと遊び的デザインによる都市生活の向上KEYWORDS: city,play, gamification, future, design, smart cities キーワード: 都市、遊び、ゲーミフィケーション、未来、デザイン、スマートシティ"
+      }
+    ],
+    "candidateScore": 7.4142,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "and",
+    "aliases": [],
+    "description": "論文や研究で複数の概念を同時に述べる際の接続詞です。研究テーマでは、異なる技術や目的を結びつける用途があります。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "With an aim of promoting an exchange of ideas among participants from different cultures and backgrounds through continued dialogue, the benefits of VE include improved foreign language and communication abilities, as we"
+      },
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "*AI-generated feedback: The aim of this theme is to create an offline AI system capable of creating informative feedback for students highlighting strengths and weaknesses of the contributions while encouraging them to i"
+      },
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "Students will focus on intelligent farming by exploring the use of AI and related technologies to enhance agricultural productivity."
+      }
+    ],
+    "candidateScore": 7.3961,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "プロトタイプ",
+    "aliases": [
+      "プロトタイプ"
+    ],
+    "description": "システムや製品の初期版を指す。研究では実用性を検証するために作成される。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "本研究では、様々な角度から検討されているWell-being について、高齢者を中心とした地域での生活、大学における学生生活、スポーツ・ボランティア活動などの分野において、どのようにIT が貢献できるかを検討し、実際にプロトタイプし、検証する。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "本研究では、様々な角度から検討されているWell-being について、高齢者を中心とした地域での生活、大学における学生生活、スポーツ・ボランティア活動などの分野において、どのようにIT が貢献できるかを検討し、実際にプロトタイプし、検証する。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 6,
+        "text": "石榑・佐藤研では、子宮頸がんの判定に用いる細胞診断用画像からAI を用いて癌組織のスクリーニングを行い、細胞診断士および医師診断支援を行うプロトタイプを試作し、その有効性、システム化を検証中である。"
+      }
+    ],
+    "candidateScore": 7.3178,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "HTML",
+    "aliases": [
+      "HTML",
+      "HyperText Markup Language"
+    ],
+    "description": "ウェブページの構造を定義する言語です。研究では、UI設計やフロントエンド開発に使用されます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 8,
+        "text": "8k/68k ASM, AVR ASM, H8 ASM, C, C++, Pascal,Visual Basic, Delphi, Ruby, HTML/CSS, PHP, Java, TypeScript (JavaScript), Nodejs, React, Perl, Shell Script, R, Python, MATLAB 等ツール: Quartus II, Ki-Cad, Eagle, Arduino, Docker,"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 8,
+        "text": "8k/68k ASM, AVR ASM, H8 ASM, C, C++, Pascal,Visual Basic, Delphi, Ruby, HTML/CSS, PHP, Java, TypeScript (JavaScript), Nodejs, React, Perl, Shell Script, R, Python, MATLAB 等ツール: Quartus II, Ki-Cad, Eagle, Arduino, Docker,"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 27,
+        "text": "html"
+      }
+    ],
+    "candidateScore": 7.3067,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "PHP",
+    "aliases": [
+      "PHP",
+      "Hypertext Preprocessor"
+    ],
+    "description": "サーバーサイドで動作するプログラミング言語です。情報システムの研究では、ウェブアプリケーションの開発に広く使用されます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 8,
+        "text": "8k/68k ASM, AVR ASM, H8 ASM, C, C++, Pascal,Visual Basic, Delphi, Ruby, HTML/CSS, PHP, Java, TypeScript (JavaScript), Nodejs, React, Perl, Shell Script, R, Python, MATLAB 等ツール: Quartus II, Ki-Cad, Eagle, Arduino, Docker,"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 8,
+        "text": "8k/68k ASM, AVR ASM, H8 ASM, C, C++, Pascal,Visual Basic, Delphi, Ruby, HTML/CSS, PHP, Java, TypeScript (JavaScript), Nodejs, React, Perl, Shell Script, R, Python, MATLAB 等ツール: Quartus II, Ki-Cad, Eagle, Arduino, Docker,"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "php?"
+      }
+    ],
+    "candidateScore": 7.2567,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "インタフェース",
+    "aliases": [
+      "インターフェース"
+    ],
+    "description": "ソフトウェアやシステムがユーザーや他のシステムとやり取りするための手段です。研究では、ユーザーの使いやすさを評価するためのインタフェース設計や、支援ツールの開発に使われます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "本研究はソフトウェア開発や運用を円滑に行うための「ソフトウェア工学」の領域を中心としますが，UI/UXに関する研究，たとえばユーザビリティ評価やインタフェース設計支援なども含みます．"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "本研究はソフトウェア開発や運用を円滑に行うための「ソフトウェア工学」の領域を中心としますが，UI/UXに関する研究，たとえばユーザビリティ評価やインタフェース設計支援なども含みます．"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 27,
+        "text": "テーマは大きく分けて，「日用品インタフェース」「マテリアルインタラクション」「プロトタイピング支援」「一芸研究」の4 つの観点でまとめています．"
+      }
+    ],
+    "candidateScore": 7.2345,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "LED",
+    "aliases": [
+      "LED"
+    ],
+    "description": "光を発する半導体デバイスで、照明や表示に使用される。研究では3次元計測に応用されている。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "長崎健",
+        "startPage": 35,
+        "endPage": 35,
+        "text": "本テーマでは，アクティブ3 次元計測を行うために，安価で照明などに普及してきたLED を用いて実現する．"
+      },
+      {
+        "teacher": "長崎健",
+        "startPage": 35,
+        "endPage": 35,
+        "text": "本テーマでは，アクティブ3 次元計測を行うために，安価で照明などに普及してきたLED を用いて実現する．"
+      },
+      {
+        "teacher": "フランク・イアン(コース外)",
+        "startPage": 77,
+        "endPage": 77,
+        "text": "Education\nI have led dozens of workshops on things like human resource management, creative thinking, life skills,and critical thinking in many places, and also developed a low-code teaching support tools."
+      }
+    ],
+    "candidateScore": 7.1887,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "スマートフォン",
+    "aliases": [
+      "スマートフォン"
+    ],
+    "description": "携帯電話で、インターネットやアプリを活用できるデバイスです。研究では、加速度センサやGPSを活用した医療・健康関連サービスの開発に使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "(5) スマートフォンとバイタルセンサ、その他医療・健康関連情報の収集と活用に関する研究"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "(5) スマートフォンとバイタルセンサ、その他医療・健康関連情報の収集と活用に関する研究"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "現在、マイナンバーカードを活用したパーソナルヘルスレコード（PHR）サービスが注目され、特に最近のスマートフォンには加速度センサ、GPS センサなどが組み込まれ、各種サービスに利用されている。"
+      }
+    ],
+    "candidateScore": 7.1511,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "インタラクティブ",
+    "aliases": [],
+    "description": "ユーザーがシステムとやり取りできる性質を持つ。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 28,
+        "text": "例えば，フォークにセンサを内蔵して，食べ物の色や食べるペースを記録しつつ，インタラクティブな音や映像を用いてユーザにフィードバックすることで，食習慣を改善するようなシステムを開発しています．"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 28,
+        "text": "例えば，フォークにセンサを内蔵して，食べ物の色や食べるペースを記録しつつ，インタラクティブな音や映像を用いてユーザにフィードバックすることで，食習慣を改善するようなシステムを開発しています．"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 28,
+        "endPage": 28,
+        "text": "たとえば，「手芸と電子工作を融合させたe-Textile」，「プリンタと導電性インクを用いた回路印刷」，「導電性素材を用いたインタラクティブな3D プリント」等も注目されています．"
+      }
+    ],
+    "candidateScore": 7.1318,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "デジタル",
+    "aliases": [
+      "デジタル技術",
+      "デジタル化"
+    ],
+    "description": "デジタルは、デジタル技術で生成または処理される情報のことを指す。研究では、古文書や写真などの物理的資料をデジタル形式に変換して保存・活用する手法が使われる。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "デジタルアーカイブの閲覧・活用を支援するシステムに関する研究\n本学では，函館市中央図書館と協働して古写真・古地図・絵はがき・ポスターなどの高解像度画像を公開する「デジタル資料館」(http://archives."
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "デジタルアーカイブの閲覧・活用を支援するシステムに関する研究\n本学では，函館市中央図書館と協働して古写真・古地図・絵はがき・ポスターなどの高解像度画像を公開する「デジタル資料館」(http://archives."
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 18,
+        "endPage": 18,
+        "text": "乳幼児から超高齢者までの全ての人の人生を可視化するデジタルツインによる生活・健康支援システム"
+      }
+    ],
+    "candidateScore": 7.125,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "トピック",
+    "aliases": [],
+    "description": "研究の中心的なテーマを指す。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 8,
+        "text": "・給電・通信状態からヒトの動きをセンシング・予測する技術\n・ヒトの動き予測に基づいて通信モードを制御する技術\n・多数のスキンイメージャの給電・通信を同時に実現するスケジューリング技術\n【これまでの主な研究トピック】\n2025 年10 月スタートの研究です。"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 8,
+        "text": "・給電・通信状態からヒトの動きをセンシング・予測する技術\n・ヒトの動き予測に基づいて通信モードを制御する技術\n・多数のスキンイメージャの給電・通信を同時に実現するスケジューリング技術\n【これまでの主な研究トピック】\n2025 年10 月スタートの研究です。"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 9,
+        "text": "・道路上を通過する車両をセンシングする技術\n・部屋の間取りを推定する技術\n・センシング対象とする場所の周辺状況推定技術\n【これまでの主な研究トピック】\n・スマートフォンの周辺状況推定\n・パッシブ音響センシングによる機器故障検知\n・マイクを使った通過車両の検出及び種別推定\n・スマートスピーカを用いた部屋の間取り推定\nWi-Fi センシング技術\n【概要】\nWi-Fi（IEEE 802."
+      }
+    ],
+    "candidateScore": 7.0868,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "オンライン",
+    "aliases": [
+      "オンライン処理"
+    ],
+    "description": "インターネットを介して行われる学習やサービスを指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "サブテーマ例：\n• プログラミング学習を効率的、効果的にするための生成AI 活用に関する研究\n• 効率的、効果的なオンライン授業の実践に関する研究\n• 対面授業と自習システムの併用によるプログラミング教育の効率化\n• PBL の運用支援と可視化、評価方法に関する研究\n• ICT を活用した防災教育教材の提案とその評価\n• GitHub 等の主要ツールの学習支援や習熟度分析等に関する研究\n• システム開発、システムデザインスキル習得を目的"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "サブテーマ例：\n• プログラミング学習を効率的、効果的にするための生成AI 活用に関する研究\n• 効率的、効果的なオンライン授業の実践に関する研究\n• 対面授業と自習システムの併用によるプログラミング教育の効率化\n• PBL の運用支援と可視化、評価方法に関する研究\n• ICT を活用した防災教育教材の提案とその評価\n• GitHub 等の主要ツールの学習支援や習熟度分析等に関する研究\n• システム開発、システムデザインスキル習得を目的"
+      },
+      {
+        "teacher": "長崎健",
+        "startPage": 36,
+        "endPage": 36,
+        "text": "実時間画像処理システムの開発\nコンピュータビジョンの研究を実世界に適用するために，すぐその場で必要な答えを必要な時に得られる実時間処理（オンライン処理）するシステムの構築を目指す．"
+      }
+    ],
+    "candidateScore": 7.0771,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "the",
+    "aliases": [],
+    "description": "定冠詞で、特定のものを指す。研究では特定の対象や結果を示す際に使われる。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "With an aim of promoting an exchange of ideas among participants from different cultures and backgrounds through continued dialogue, the benefits of VE include improved foreign language and communication abilities, as we"
+      },
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "title, initial post length, ease of English) will be examined to determine which commonly result in high or low engagement with others."
+      },
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "A challenge of this activity is the creation of specifically formatted summary graphs which report results from up to 1000 students from around the world, categorized by culture."
+      }
+    ],
+    "candidateScore": 7.0768,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ナビゲーション",
+    "aliases": [],
+    "description": "ナビゲーションは、ある場所から別の場所へ移動する際の guidance です。研究では、センサや位置情報技術を用いて歩行者や車載機器が安全かつ効率的に移動できるようにする技術が使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "・ユビキタスコンピューティング分野，モバイルコンピューティング分野に興味のある学生・交通システム，モビリティ，ナビゲーション，自動運転に興味のある学生・センサ技術，IoT技術，位置情報技術，ウェアラブルデバイスに興味のある学生・AI 技術，AI 応用，データサイエンス（データ分析，可視化）に興味のある学生・大学院進学を考えている学生・世の中の役に立つ技術に関わりたい学生・新しいものを作りたいと考えている学生"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "・ユビキタスコンピューティング分野，モバイルコンピューティング分野に興味のある学生・交通システム，モビリティ，ナビゲーション，自動運転に興味のある学生・センサ技術，IoT技術，位置情報技術，ウェアラブルデバイスに興味のある学生・AI 技術，AI 応用，データサイエンス（データ分析，可視化）に興味のある学生・大学院進学を考えている学生・世の中の役に立つ技術に関わりたい学生・新しいものを作りたいと考えている学生"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "例えば，都市に設置した気象センサネットワークによる歩行者ナビゲーション，車載センサを用いた道路の凸凹推定，車載マイクを用いた水はね検知，インソール型デバイスを用いた歩道の路面状況推定などが挙げられます．"
+      }
+    ],
+    "candidateScore": 7.0277,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "uiux",
+    "aliases": [
+      "uiux",
+      "ユーザーインターフェースとユーザー経験設計"
+    ],
+    "description": "ユーザーが製品やサービスと交互作用する際の体験を設計する分野です。研究では、ロボットが人とコミュニケーションする際の操作性や社会適応性を高めるためのデザインが関与します。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "西沢俊広(コース外)",
+        "startPage": 49,
+        "endPage": 50,
+        "text": "ソーシャルロボットの研究開発\n音声やジェスチャーなどで人と直接コミュニケーションするロボットのデザインおよび、社会適応のためのUIUX デザインに関する研究を実施します。"
+      },
+      {
+        "teacher": "西沢俊広(コース外)",
+        "startPage": 49,
+        "endPage": 50,
+        "text": "ソーシャルロボットの研究開発\n音声やジェスチャーなどで人と直接コミュニケーションするロボットのデザインおよび、社会適応のためのUIUX デザインに関する研究を実施します。"
+      },
+      {
+        "teacher": "長田純一(コース外)",
+        "startPage": 63,
+        "endPage": 63,
+        "text": "後述する「ソーシャルロボット・コミュニケーションロボットの社会適応のためのUIUX デザイン」との違いは、実際に稼働するロボットのプロタイプに重点を置いている点です。"
+      }
+    ],
+    "candidateScore": 7.0175,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "セキュリティ",
+    "aliases": [],
+    "description": "システムやデータの不正アクセスや損失を防ぐための技術や手段です。研究室ではネットワークやアプリケーションの安全性を確保するための方法を探ります。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "ざっくりと、セキュリティ、モバイルコンピューティングに興味のある方、大学院進学を検討している方、歓迎します。"
+      },
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "ざっくりと、セキュリティ、モバイルコンピューティングに興味のある方、大学院進学を検討している方、歓迎します。"
+      },
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "安全で信頼できるネットワークシステムの研究\n情報システムを構築するには、セキュリティの確保や分散システムの振る舞いの理解が必要です。"
+      }
+    ],
+    "candidateScore": 7.0045,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "プロセス",
+    "aliases": [
+      "開発プロセス",
+      "業務プロセス"
+    ],
+    "description": "ある目的を達成するために行う一連の手順や活動を指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "支援対象は要件定義・設計・実装・テストといった工程に限定せず，アジャイル開発プロセスの支援やドキュメンテーション（仕様書作成支援など）まで幅広く扱います．"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "・大規模言語モデルを用いた適切なコードコメントの自動生成・ChatGPT へのクラス設計プロセスの指示によるクラス図の自動生成・Web サイト使用時における操作ログの特徴を用いたユーザーの感情変化の分析・ソースコードの要約によるコメント生成手法の提案・NEM とカードソーティングによるユーザインタフェース変更後のユーザビリティの評価・コードクローン検出を用いたクラウド知識に基づくデバッグ支援システムの構築・ゴール指向要求分析における顧客"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "・大規模言語モデルを用いた適切なコードコメントの自動生成・ChatGPT へのクラス設計プロセスの指示によるクラス図の自動生成・Web サイト使用時における操作ログの特徴を用いたユーザーの感情変化の分析・ソースコードの要約によるコメント生成手法の提案・NEM とカードソーティングによるユーザインタフェース変更後のユーザビリティの評価・コードクローン検出を用いたクラウド知識に基づくデバッグ支援システムの構築・ゴール指向要求分析における顧客"
+      }
+    ],
+    "candidateScore": 7.0011,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "シミュレーション",
+    "aliases": [
+      "シミュレーション"
+    ],
+    "description": "現象やシステムをコンピュータで再現して分析する手法です。研究では、手術やリハビリの効果を予測するためのモデルを作成することがあります。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 19,
+        "endPage": 19,
+        "text": "・AR，MR，xR 技術による実空間と仮想空間を統合し，手術ナビゲーションシステムや手術シミュレーションやトレーニング支援など・AR，MR，xR 技術によるリハビリ状況の可視化と指"
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 19,
+        "endPage": 19,
+        "text": "・AR，MR，xR 技術による実空間と仮想空間を統合し，手術ナビゲーションシステムや手術シミュレーションやトレーニング支援など・AR，MR，xR 技術によるリハビリ状況の可視化と指"
+      },
+      {
+        "teacher": "川越敏司(コース外)",
+        "startPage": 55,
+        "endPage": 55,
+        "text": "研究成果としては、数学的な理論による解析やコンピュータ上でのシミュレーションが主なものになります。"
+      }
+    ],
+    "candidateScore": 6.9991,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "HOKKAIDO",
+    "aliases": [
+      "HOKKAIDO"
+    ],
+    "description": "北海道の略称。情報システム分野では、スマートシティの研究や地域課題の解決に使われる。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 46,
+        "endPage": 47,
+        "text": "analysis of smart city initiative pitfalls in Hokkaido - Hakodate 2075: a simulation game based on hazard map data事例: - 絵文字信号機: スピード抑制を目的とした絵文字ベースの信号機プロトタイプ- 冬季の雪かき効率向上のためのリアルタイムマップを用いた地区対抗競技：予備実験- 北海道のスマートシティ施策の落とし穴に関する"
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 68,
+        "endPage": 68,
+        "text": "●感情を利用したゲームベースの物語生成システムの研究（2018 年度）\n●ホラーゲームの恐怖感を引き出す生体情報の効果的な活用方法の研究（2015 年度）※ HOKKAIDO 学生アプリコンテスト企業賞受賞"
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 68,
+        "endPage": 68,
+        "text": "●感情を利用したゲームベースの物語生成システムの研究（2018 年度）\n●ホラーゲームの恐怖感を引き出す生体情報の効果的な活用方法の研究（2015 年度）※ HOKKAIDO 学生アプリコンテスト企業賞受賞"
+      }
+    ],
+    "candidateScore": 6.9976,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ストレス",
+    "aliases": [],
+    "description": "心身にかかる負の感情や緊張状態を指す。研究では、音楽がストレスを低減する効果が考察される。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "伊藤精英(コース外)",
+        "startPage": 57,
+        "endPage": 57,
+        "text": "音楽は、人の心身に影響し、時には快活にしたり、時にはストレスを低減したりしてくれます。"
+      },
+      {
+        "teacher": "伊藤精英(コース外)",
+        "startPage": 57,
+        "endPage": 57,
+        "text": "音楽は、人の心身に影響し、時には快活にしたり、時にはストレスを低減したりしてくれます。"
+      },
+      {
+        "teacher": "伊藤精英(コース外)",
+        "startPage": 57,
+        "endPage": 57,
+        "text": "音楽は、人の心身に影響し、時には快活にしたり、時にはストレスを低減したりしてくれます。"
+      }
+    ],
+    "candidateScore": 6.9869,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "GitHub",
+    "aliases": [
+      "GitHub"
+    ],
+    "description": "開発者向けのコード管理プラットフォームです。研究室でプロジェクトのソースコードを共有や管理するために使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石尾隆",
+        "startPage": 2,
+        "endPage": 2,
+        "text": "主な道具としては、GitHub などのリポジトリに蓄積されたデータや、GPT などの大規模言語モデル、様々なプログラミング言語用に公開されている解析ツールを使用します。"
+      },
+      {
+        "teacher": "石尾隆",
+        "startPage": 2,
+        "endPage": 2,
+        "text": "主な道具としては、GitHub などのリポジトリに蓄積されたデータや、GPT などの大規模言語モデル、様々なプログラミング言語用に公開されている解析ツールを使用します。"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "サブテーマ例：\n• プログラミング学習を効率的、効果的にするための生成AI 活用に関する研究\n• 効率的、効果的なオンライン授業の実践に関する研究\n• 対面授業と自習システムの併用によるプログラミング教育の効率化\n• PBL の運用支援と可視化、評価方法に関する研究\n• ICT を活用した防災教育教材の提案とその評価\n• GitHub 等の主要ツールの学習支援や習熟度分析等に関する研究\n• システム開発、システムデザインスキル習得を目的"
+      }
+    ],
+    "candidateScore": 6.982,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "取り組む",
+    "aliases": [
+      "取り組む"
+    ],
+    "description": "ある問題やテーマに対して努力して解決することを指す。研究室では、特定のテーマに取り組むことで技術的な解決策を提案する。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "石榑康雄\nはじめに\n超高齢化社会の到来により、医療・健康分野におけるICT 活用（メディカルICT、ヘルステックなどと呼ばれるの分野）が急速に進展しています。石榑・佐藤研究室では、こうした広く医療・健康分野の社会課題を情報技術を活用して解決することを目的とする研究を進めています。石榑研究室は、佐藤生馬先生と共同研究室を運営しており、2 名の教員による共同指導体制をとっています。そのため、ゼミなどの研究室活動は石榑・佐藤研として合同で実施"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "テーマに取り組むにあたっては、健康行動変容を必要とする様々な場面・対象を想定し、ICT をどのように活用すると効果的に行動変容を促せるかを検討し、実際に技術的な方法を検討・提案していく。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "糖尿病・肥満等の慢性疾患管理において、ランニング・ウォーキング等の有酸素運動が有効とされる。しかしながら、こうした健康行動は単調で負担が大きいため継続が難しいことで知られている。我々は最近軽量化が進んでいる最新のAR グラスを活用して仮想のパートナーを実空間に表示することで、ランニング・ウォーキングを効果的に動機づけるための研究開発に取り組んでいる。また関連テーマとしてAR グラスのながら利用における危険性に注目し、安全対策のための技術"
+      }
+    ],
+    "candidateScore": 6.9816,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "システムコース",
+    "aliases": [],
+    "description": "情報システムを専門的に学ぶコースで、実務に即した研究を重視する。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "西沢俊広(コース外)",
+        "startPage": 49,
+        "endPage": 49,
+        "text": "情報システムコースの学生は特に要求される機能を分析し、機能を実システムに割り当てたあと、実際のプロトタイプを開発する部分を重視した研究をしてもらいます。"
+      },
+      {
+        "teacher": "西沢俊広(コース外)",
+        "startPage": 49,
+        "endPage": 49,
+        "text": "情報システムコースの学生は特にデータ共有技術に関わる部分を重視した研究を担当してもらいます。"
+      },
+      {
+        "teacher": "西沢俊広(コース外)",
+        "startPage": 49,
+        "endPage": 49,
+        "text": "情報システムコースの学生は特にIT インフラである管理システムの実装技術にかかわる部分を重視した研究を担当してもらいます。"
+      }
+    ],
+    "candidateScore": 6.9491,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "アプローチ",
+    "aliases": [],
+    "description": "ある問題やテーマに向き合う方法や手段を指す。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "中小路久美代",
+        "startPage": 33,
+        "endPage": 34,
+        "text": "市民参加型のプロセスでデータアーカイビングを進めることや、市民にわかりやすい形としてデータを物理的に表す（データ物理化）ことなどのアプローチも含みます。"
+      },
+      {
+        "teacher": "中小路久美代",
+        "startPage": 33,
+        "endPage": 34,
+        "text": "市民参加型のプロセスでデータアーカイビングを進めることや、市民にわかりやすい形としてデータを物理的に表す（データ物理化）ことなどのアプローチも含みます。"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 45,
+        "text": "私は、ゲームやゲーム的システムが社会現象の理解や影響にどのように役立つかを研究しており、デザイン学、コミュニケーション学、アクターネットワーク理論など、学際的なアプローチを用いています。"
+      }
+    ],
+    "candidateScore": 6.9425,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "スマート",
+    "aliases": [
+      "スマートな"
+    ],
+    "description": "知能や技術を活かした効率的なシステムを指す。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 9,
+        "text": "・道路上を通過する車両をセンシングする技術\n・部屋の間取りを推定する技術\n・センシング対象とする場所の周辺状況推定技術\n【これまでの主な研究トピック】\n・スマートフォンの周辺状況推定\n・パッシブ音響センシングによる機器故障検知\n・マイクを使った通過車両の検出及び種別推定\n・スマートスピーカを用いた部屋の間取り推定\nWi-Fi センシング技術\n【概要】\nWi-Fi（IEEE 802."
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "キーワード：センサ，IoT（Internet of Things），参加型センシング，センサネットワーク，機械学習研究トピック：(1) モバイルセンシング技術（プローブ情報システム，参加型センシング）と応用システム(2)スマート交通システム，モビリティサービスのためのセンシング技術(3) スマートシティのためのセンシング技術(4) 実世界センシングデータを活用した応用システム"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "キーワード：センサ，IoT（Internet of Things），参加型センシング，センサネットワーク，機械学習研究トピック：(1) モバイルセンシング技術（プローブ情報システム，参加型センシング）と応用システム(2)スマート交通システム，モビリティサービスのためのセンシング技術(3) スマートシティのためのセンシング技術(4) 実世界センシングデータを活用した応用システム"
+      }
+    ],
+    "candidateScore": 6.9318,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "Wi-Fi",
+    "aliases": [
+      "wifi"
+    ],
+    "description": "無線通信技術で、インターネットに接続するための手段である。研究では、周辺環境をセンシングするための技術として利用される。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 8,
+        "endPage": 9,
+        "text": "・道路上を通過する車両をセンシングする技術\n・部屋の間取りを推定する技術\n・センシング対象とする場所の周辺状況推定技術\n【これまでの主な研究トピック】\n・スマートフォンの周辺状況推定\n・パッシブ音響センシングによる機器故障検知\n・マイクを使った通過車両の検出及び種別推定\n・スマートスピーカを用いた部屋の間取り推定\nWi-Fi センシング技術\n【概要】\nWi-Fi（IEEE 802."
+      }
+    ],
+    "candidateScore": 6.9277,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "FPGA",
+    "aliases": [
+      "fpga"
+    ],
+    "description": "現場で柔軟に回路を設計できるハードウェアです。暗号や画像処理などの実時間処理に使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "白勢政明",
+        "startPage": 26,
+        "endPage": 26,
+        "text": "暗号のハードウェア実装\n楕円曲線暗号をFPGA のようなハードウェアに実装する研究を行います。"
+      },
+      {
+        "teacher": "白勢政明",
+        "startPage": 26,
+        "endPage": 26,
+        "text": "暗号のハードウェア実装\n楕円曲線暗号をFPGA のようなハードウェアに実装する研究を行います。"
+      },
+      {
+        "teacher": "長崎健",
+        "startPage": 36,
+        "endPage": 36,
+        "text": "＜テーマ例＞\n●Xilinx 社FPGA を用い，ハードウェアとソフトウェアの両方を駆使した，実時間処理\n●ルネサスエレクトロニクス社が開発した画像処理向けのマイコンを利用し，実時間画像処理システムの開発"
+      }
+    ],
+    "candidateScore": 6.9222,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": ".com",
+    "aliases": [
+      "ウェブサイトのドメイン"
+    ],
+    "description": ".comはインターネット上のウェブサイトのドメインの一種です。研究室のホームページや関連資料に使われることがあります。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "https://calendly.com/pman0214/b4-interview"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "研究室訪問前に、関連URL のページを必ず読んでください。https://sites.google.com/keilab.net/home/"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 11,
+        "endPage": 11,
+        "text": "研究室訪問前に、関連URL のページを必ず読んでください。https://sites.google.com/keilab.net/home/"
+      }
+    ],
+    "candidateScore": 6.9089,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "コンテンツ",
+    "aliases": [],
+    "description": "情報の内容やデータを指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "姜暁鴻",
+        "startPage": 21,
+        "endPage": 21,
+        "text": "無線隠蔽通信\n隠蔽通信とは従来の安全通信方式とは異なるものであり, 通信のコンテンツの保護に加えて, 通信自体を敵の検出から保護する."
+      },
+      {
+        "teacher": "姜暁鴻",
+        "startPage": 21,
+        "endPage": 21,
+        "text": "無線隠蔽通信\n隠蔽通信とは従来の安全通信方式とは異なるものであり, 通信のコンテンツの保護に加えて, 通信自体を敵の検出から保護する."
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 28,
+        "text": "こうした環境を想定して，ユーザが理解しやすい日常的な動作を活用して，仮想空間と現実空間のコンテンツをなめらかに連携できるようなインタラクション技術の開発に取り組みます．"
+      }
+    ],
+    "candidateScore": 6.9032,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "HoloLens",
+    "aliases": [
+      "HoloLens",
+      "HoloLens 2",
+      "Microsoft HoloLens"
+    ],
+    "description": "拡張現実（AR）を実現する頭部装着型デバイス。医療や教育分野で実験的な応用が進められている。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 19,
+        "endPage": 19,
+        "text": "AR，MR，ｘR 技術および生成AI を用いた医療現場支援システム\n本研究では，多くの知識や経験が必要となる医療現場においてHoloLens やAppleVisonPro およびiPad Pro によるAR，MR，ｘR 技術や生成AI を用いて実用的かつ直感的に理解可能な医療現場支援システムを開発する．"
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 19,
+        "endPage": 19,
+        "text": "AR，MR，ｘR 技術および生成AI を用いた医療現場支援システム\n本研究では，多くの知識や経験が必要となる医療現場においてHoloLens やAppleVisonPro およびiPad Pro によるAR，MR，ｘR 技術や生成AI を用いて実用的かつ直感的に理解可能な医療現場支援システムを開発する．"
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 19,
+        "endPage": 19,
+        "text": "各種ウェアラブルデバイスやセンサを用いた健康増進を目指した運動支援システム\n本研究ではスマートフォンやスパートウォッチおよびHoloLens やAppleVisonPro などのデバイス，Azure Kinect や体組成計などのセンサを用いて正しく運動することを支援するシステムの開発を行います．"
+      }
+    ],
+    "candidateScore": 6.899,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "モデリング",
+    "aliases": [
+      "モデル作成"
+    ],
+    "description": "システムやプロセスを図や式で表現する手法です。研究では教材開発やソフトウェア評価に応用されます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "• ソフトウェア開発の見積りや評価手法についての研究\n• プログラミングやモデリングの実践的教材の開発と評価\nデータ収集、分析、可視化、評価などに当たって、学生の所属コースに応じた方法を用いて研究を遂行してもらう予定です。"
+      },
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "• ソフトウェア開発の見積りや評価手法についての研究\n• プログラミングやモデリングの実践的教材の開発と評価\nデータ収集、分析、可視化、評価などに当たって、学生の所属コースに応じた方法を用いて研究を遂行してもらう予定です。"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 29,
+        "endPage": 29,
+        "text": "手芸全般／モデリング／イラスト／動画制作／ゲーム制作／ダンス／楽器／スポーツ，等々."
+      }
+    ],
+    "candidateScore": 6.8765,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "research",
+    "aliases": [
+      "研究"
+    ],
+    "description": "学問的な調査や分析を行う活動です。研究室では具体的なテーマを選び、そのテーマについて調べたり実験したりします。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "松原克弥",
+        "startPage": 38,
+        "endPage": 38,
+        "text": "https://research."
+      },
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "Research Topics Determining characteristics of engaging discussions: By analyzing quantitative data from recently created detailed forum reports, various factors of forum posts (e."
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 45,
+        "text": "The main research directions of the lab include: - Urban Gamification – Investigating how playful design and game-like systems can improve urban livability."
+      }
+    ],
+    "candidateScore": 6.8669,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "spss",
+    "aliases": [
+      "spss",
+      "SPSS"
+    ],
+    "description": "統計分析ソフトウェアで、データの解析に使用されます。研究では、SPSS/AMOSを用いて構造方程式モデルの分析が行われます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "分析はSPSS/AMOS を用いて行われます。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "分析はSPSS/AMOS を用いて行われます。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 99,
+        "text": "Structural equation modeling (SEM) will be conducted in SPSS AMOS."
+      }
+    ],
+    "candidateScore": 6.8568,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "スポーツ",
+    "aliases": [],
+    "description": "スポーツは、身体を動かして行う競技や活動のことです。研究では、高齢者や学生の生活にITがどのように貢献できるかを検討する場合があります。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "医療分野、高齢者支援、健康増進、健康行動変容、スポーツテック、Well-being などに関心がある学生は是非、教員、所属学生と話しをして、社会で求められる研究、人の役に立つ研究とは何か、を考えてみてください。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "本研究では、様々な角度から検討されているWell-being について、高齢者を中心とした地域での生活、大学における学生生活、スポーツ・ボランティア活動などの分野において、どのようにIT が貢献できるかを検討し、実際にプロトタイプし、検証する。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 4,
+        "endPage": 4,
+        "text": "本研究では、様々な角度から検討されているWell-being について、高齢者を中心とした地域での生活、大学における学生生活、スポーツ・ボランティア活動などの分野において、どのようにIT が貢献できるかを検討し、実際にプロトタイプし、検証する。"
+      }
+    ],
+    "candidateScore": 6.8385,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "アイデア",
+    "aliases": [],
+    "description": "新しい考えや構想を指す。研究室選びでは、実現可能なプロトタイプへの転換が難しい場合がある。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "塚田浩二",
+        "startPage": 28,
+        "endPage": 28,
+        "text": "一方，こうしたツールはいまだ玄人向けであり，頭で思い描いたアイデアを実際に動作するプロトタイプとして実現することは困難です．"
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 28,
+        "endPage": 28,
+        "text": "一方，こうしたツールはいまだ玄人向けであり，頭で思い描いたアイデアを実際に動作するプロトタイプとして実現することは困難です．"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 46,
+        "text": "jp までメールで連絡の上、アイデアや研究方向について話し合う面談を設定してください。"
+      }
+    ],
+    "candidateScore": 6.8301,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "タブレット",
+    "aliases": [
+      "タブレット端末"
+    ],
+    "description": "タブレットは、手持ちしやすい形状のコンピュータデバイスで、触屏操作が可能。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "伊藤恵",
+        "startPage": 10,
+        "endPage": 10,
+        "text": "サブテーマ例：\n• 生成AI を活用した観光情報の収集- 分析- 提示等に関する研究\n• 観光客のみならず地域住民も対象とした観光情報支援とその評価\n• SNS を活用した観光地イメージの分析とその評価\n• IoT 等を活用した北海道新幹線車内の新たな楽しみの提供に関する研究\n• コロナ禍における混雑度などを踏まえた観光情報に関する研究\n• 地域で活用可能なICT 活用型防災教育教材の開発と実践に関する研究\n• タブレット端末やIoT "
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "このテーマでは，LLM，自然言語処理技術，スマートフォン／タブレットデバイス，情報推薦技術，オープンデータ，深層学習などを活用します．"
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 70,
+        "endPage": 70,
+        "text": "●タブレット端末におけるタッチ操作を活用したプログラミング教育支援アプリの開発（2015 年度）※HOKKAIDO 学生アプリコンテスト企業賞受賞"
+      }
+    ],
+    "candidateScore": 6.8193,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "データサイエンス",
+    "aliases": [
+      "データ分析",
+      "データ可視化"
+    ],
+    "description": "データから情報を引き出す技術です。研究では交通や自動運転のデータを分析して改善するためのツールとして使われます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "・ユビキタスコンピューティング分野，モバイルコンピューティング分野に興味のある学生・交通システム，モビリティ，ナビゲーション，自動運転に興味のある学生・センサ技術，IoT技術，位置情報技術，ウェアラブルデバイスに興味のある学生・AI 技術，AI 応用，データサイエンス（データ分析，可視化）に興味のある学生・大学院進学を考えている学生・世の中の役に立つ技術に関わりたい学生・新しいものを作りたいと考えている学生"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "・ユビキタスコンピューティング分野，モバイルコンピューティング分野に興味のある学生・交通システム，モビリティ，ナビゲーション，自動運転に興味のある学生・センサ技術，IoT技術，位置情報技術，ウェアラブルデバイスに興味のある学生・AI 技術，AI 応用，データサイエンス（データ分析，可視化）に興味のある学生・大学院進学を考えている学生・世の中の役に立つ技術に関わりたい学生・新しいものを作りたいと考えている学生"
+      },
+      {
+        "teacher": "寺沢憲吾",
+        "startPage": 30,
+        "endPage": 30,
+        "text": "画像工学、パターン認識、データサイエンス、情報数学（離散数学やグラフ理論）、アルゴリズムとデータ構造など（全部ではなく一つでも）が好きな人向きです。"
+      }
+    ],
+    "candidateScore": 6.8168,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "シンプル",
+    "aliases": [],
+    "description": "複雑でない、わかりやすい状態を指す。研究では設計やシステムを簡潔にすることによって効率が向上する。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "山内翔(コース外)",
+        "startPage": 43,
+        "endPage": 43,
+        "text": "3D プリンタによる立体構造の活用で設計をシンプルにし，コンピュータによる自動設計システムでロボットを自動で生み出します．"
+      },
+      {
+        "teacher": "山内翔(コース外)",
+        "startPage": 43,
+        "endPage": 43,
+        "text": "3D プリンタによる立体構造の活用で設計をシンプルにし，コンピュータによる自動設計システムでロボットを自動で生み出します．"
+      },
+      {
+        "teacher": "山内翔(コース外)",
+        "startPage": 43,
+        "endPage": 43,
+        "text": "この利点を活かせば，ロボットの設計を劇的にシンプルにしながら，丈夫なボディまで実現できます．"
+      }
+    ],
+    "candidateScore": 6.81,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "GPA",
+    "aliases": [
+      "gpa"
+    ],
+    "description": "学業成績の平均値で、各科目の点数を一定の基準で換算して算出します。研究では学業成績と学習方略の関連性を分析する際に使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "標準化された質問紙調査により大学生の自己効力感およびメタ認知的学習方略を測定し、学業成績（GPA や授業評価）との関連を構造方程式モデリング（SEM）により分析します。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "標準化された質問紙調査により大学生の自己効力感およびメタ認知的学習方略を測定し、学業成績（GPA や授業評価）との関連を構造方程式モデリング（SEM）により分析します。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 99,
+        "text": "Data will be collected through standardized questionnaires assessing self-efficacy and metacognitive strategies, and linked with academic performance indicators(GPA and course evaluations)."
+      }
+    ],
+    "candidateScore": 6.8068,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ニューラルネットワーク",
+    "aliases": [],
+    "description": "人間の脳の働きを模倣した計算モデルです。自律移動ロボットや自動運転などで、複雑なパターンを学習して判断するための技術として使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "香取勇一(コース外)",
+        "startPage": 61,
+        "endPage": 61,
+        "text": "自律移動ロボットのためのニューラルネットワーク\n自律移動ロボットや自動運転の研究が盛んに進められています。"
+      },
+      {
+        "teacher": "香取勇一(コース外)",
+        "startPage": 61,
+        "endPage": 61,
+        "text": "自律移動ロボットのためのニューラルネットワーク\n自律移動ロボットや自動運転の研究が盛んに進められています。"
+      },
+      {
+        "teacher": "香取勇一(コース外)",
+        "startPage": 61,
+        "endPage": 61,
+        "text": "自律移動ロボットのためのニューラルネットワーク\n自律移動ロボットや自動運転の研究が盛んに進められています。"
+      }
+    ],
+    "candidateScore": 6.8028,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "amos",
+    "aliases": [
+      "amos",
+      "SPSS/AMOS"
+    ],
+    "description": "統計解析ソフトウェアで、構造方程式モデリングを実行する。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "分析はSPSS/AMOS を用いて行われます。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 98,
+        "text": "分析はSPSS/AMOS を用いて行われます。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 98,
+        "endPage": 99,
+        "text": "Structural equation modeling (SEM) will be conducted in SPSS AMOS."
+      }
+    ],
+    "candidateScore": 6.7316,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "テキスト",
+    "aliases": [
+      "テキストデータ",
+      "テキスト情報"
+    ],
+    "description": "文字列で表された情報です。研究では画像を文字に変換したり、情報検索や知識抽出に使われます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "寺沢憲吾",
+        "startPage": 30,
+        "endPage": 30,
+        "text": "このテーマでは画像処理、パターン認識、機械学習（とくに深層学習＝ディープラーニング）、文字列解析、情報検索などの技術を用いて、人間には読みづらい画像をテキスト化したり、文字に限らずさまざまな絵や記号を処理したり、機械による情報検索や知識抽出を可能にしたり、人間が扱いやすいようにデータを整形したり便利なシステムを開発したりすることをめざします。"
+      },
+      {
+        "teacher": "寺沢憲吾",
+        "startPage": 30,
+        "endPage": 30,
+        "text": "このテーマでは画像処理、パターン認識、機械学習（とくに深層学習＝ディープラーニング）、文字列解析、情報検索などの技術を用いて、人間には読みづらい画像をテキスト化したり、文字に限らずさまざまな絵や記号を処理したり、機械による情報検索や知識抽出を可能にしたり、人間が扱いやすいようにデータを整形したり便利なシステムを開発したりすることをめざします。"
+      },
+      {
+        "teacher": "寺沢憲吾",
+        "startPage": 30,
+        "endPage": 30,
+        "text": "jp/miwo/そあん：古活字画像を用いて現代日本語テキストを描画するライブラリhttp://codh."
+      }
+    ],
+    "candidateScore": 6.7087,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "フィールド",
+    "aliases": [],
+    "description": "研究や実験で対象となる現実の場所や状況を指す。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "特に，全国有数の観光地である函館を主要なフィールドとして，函館の観光データを活用したアプリケーションの開発と実験的評価を行います．"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "特に，全国有数の観光地である函館を主要なフィールドとして，函館の観光データを活用したアプリケーションの開発と実験的評価を行います．"
+      },
+      {
+        "teacher": "川越敏司(コース外)",
+        "startPage": 55,
+        "endPage": 55,
+        "text": "因子分析やコンジョイント分析などのこれまで標準的であった統計手法に加えて、ベイズ学習といったデータサイエンスの手法を取り入れ、特に実験室やフィールドで得られた実験データ（エビデンス）に基づく因果的アプローチを中心に、次世代のマーケティング・リサーチを支援するシステムの開発を目指します。"
+      }
+    ],
+    "candidateScore": 6.6942,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "learning",
+    "aliases": [
+      "学習",
+      "学び"
+    ],
+    "description": "知識やスキルを獲得する過程である。研究では、教育や情報システムの文脈で学習の方法や効果を探究する。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "バゲンダ・ドミニク",
+        "startPage": 42,
+        "endPage": 42,
+        "text": "We are developing and testing information systems to support learning as well as real-time monitoring and evaluation of public health activities in a hard-to-reach area in Uganda."
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 45,
+        "text": "- Game-Based Learning – Exploring how games and play can support learning, knowledge sharing, and education."
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 47,
+        "endPage": 47,
+        "text": "Learn by play: game-based learning and gamified learning applications 遊びを通して学ぶ― ゲームベース学習とゲーミフィケーション学習アプリKEYWORDS: games, play, gamification, meta-learning,experiment, survey, design キーワード: ゲーム、遊び、ゲーミフィケーション、メタラーニング、実験、調査"
+      }
+    ],
+    "candidateScore": 6.6533,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "サポート",
+    "aliases": [
+      "支援"
+    ],
+    "description": "ある目的のために手助けを行う行為です。研究では開発者や学習者の作業を効果的にサポートする方法を探ることがあります。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "ソフトウェア開発を支援するシステム/手法に関する研究\nソフトウェア開発は高度に知的な作業であり，その生産性を高めるためには開発者の作業を適切にサポートする仕組みが必要とされます．"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 16,
+        "endPage": 16,
+        "text": "ソフトウェア開発を支援するシステム/手法に関する研究\nソフトウェア開発は高度に知的な作業であり，その生産性を高めるためには開発者の作業を適切にサポートする仕組みが必要とされます．"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 45,
+        "endPage": 46,
+        "text": "指導は主に英語で行いますが、日本語によるサポートも可能な範囲で提供します。"
+      }
+    ],
+    "candidateScore": 6.6382,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ディスプレイ",
+    "aliases": [
+      "表示装置"
+    ],
+    "description": "情報を視覚的に表示する装置である。研究では、ウェアラブルやHMDに組み込まれて、ユーザーの行動や環境に応じて情報を提示する手法が提案されている。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "塚田浩二",
+        "startPage": 28,
+        "endPage": 28,
+        "text": "実際の卒研テーマ例:「消極性コミュニケーションを支援するウェアラブルディスプレイ（2024）」「HidEye:片目を隠す動作によるHMD 用インタラクション手法の提案（2024，修士）」「多様な学習状況をフィードバックするペン型デバイス（2023）」「習慣的なゴミ捨てを楽しく支援するゴミ箱型デバイス(2022)」http://mobiquitous."
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 66,
+        "endPage": 66,
+        "text": "●ディスプレイやHMD\n・球体ディスプレイ(https://www."
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 66,
+        "endPage": 66,
+        "text": "●ディスプレイやHMD\n・球体ディスプレイ(https://www."
+      }
+    ],
+    "candidateScore": 6.6099,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ユビキタスコンピューティング",
+    "aliases": [
+      "Ubiquitous Computing"
+    ],
+    "description": "あらゆる場所に存在するコンピュータが周囲の環境を感知し、人間の行動に応じて適切に反応する技術です。研究では、既設のWi-Fi機器を活用したセンシングや、屋内・屋外での人数推定などに応用されています。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 9,
+        "endPage": 9,
+        "text": "・カメラの設置が困難な浴室のような場所でのセンシング\n・原理的にセンシングが困難である屋外でのWi-Fi センシング\n・既設のWi-Fi 機器を用いた混雑度センシング\n・位置推定及びその応用\n【これまでの主な研究トピック】\n・IoT 機器設置場所に基づくグループ化\n・ワイヤレスヘッドホンのユーザ認証\n・屋内環境における人数推定\n・屋外における自動車・自転車・歩行者の検出・位置推定\n行動センシング技術\n【概要】\n人間の行動のセンシングは、"
+      }
+    ],
+    "candidateScore": 6.6045,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "機械学習",
+    "aliases": [
+      "ML",
+      "機械学習"
+    ],
+    "description": "コンピュータがデータからパターンを学び、予測や分類を行う手法です。研究では画像処理や動作検出に応用され、システムの自動化に使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "石田の研究では、ハードウェア（アナログ，ディジタル）から無線通信、信号処理、データ分析、機械学習までの広い技術、多様なツール・言語を用いて実際に動くシステムを実現することを目指しています。"
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 18,
+        "endPage": 18,
+        "text": "（全てでなく興味があるもの）・手術画像の特徴抽出，特徴点の３D トラッキングなど・深層学習によるセグメンテーションやレジストレーションなど医用画像処理全般の自動化・脳腫瘍摘出術用の各種情報の機械学習および深層学https://sites."
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 19,
+        "endPage": 19,
+        "text": "そして，体系化した動作検出・解析アルゴリズムと各動作に対応した動作検出の指標となるデータベースを構築する特に，動作検出・解析アルゴリズムとして，各センサからの情報をパターンマッチングや機械学習および深層学習により可能とする．"
+      }
+    ],
+    "candidateScore": 6.6006,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "examples",
+    "aliases": [
+      "EXAMPLES",
+      "例",
+      "例子"
+    ],
+    "description": "研究テーマの具体例を示すものである。提示された用例は、都市ゲーミフィケーションやゲームベース学習のプロジェクトに使われる具体的な提案や実験内容を示している。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 46,
+        "endPage": 47,
+        "text": "方法: さまざまな手法が適用可能です：a) Research-through-Design による遊び的プローブや都市ゲーミフィケーションのデジタルシステムプロトタイプ作成b) 都市ゲーミフィケーションシステムの効果に関するデザイン実験c) 遊べるスマートシティプロジェクトの変化や効果に関するデザイン思考分析EXAMPLES: - Emoji Street Lights: a prototype of emoji-based traff"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 46,
+        "endPage": 47,
+        "text": "方法: さまざまな手法が適用可能です：a) Research-through-Design による遊び的プローブや都市ゲーミフィケーションのデジタルシステムプロトタイプ作成b) 都市ゲーミフィケーションシステムの効果に関するデザイン実験c) 遊べるスマートシティプロジェクトの変化や効果に関するデザイン思考分析EXAMPLES: - Emoji Street Lights: a prototype of emoji-based traff"
+      },
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 47,
+        "endPage": 47,
+        "text": "方法:さまざまな手法が適用可能です：a) ゲームベース学習環境のデザイン思考分析b) ゲームベース学習やゲーミフィケーションアプリの効果に関するデザイン実験c) シリアスゲームやゲーミフィケーション学習アプリ作成のためのResearch-through-Design 実践EXAMPLES: - What do people learn when playing urban simulation games?"
+      }
+    ],
+    "candidateScore": 6.5922,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ac.jp",
+    "aliases": [],
+    "description": "大学の公式サイトのドメインです。研究室の紹介や関連資料に使われます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "※研究室訪問の前に，関連URL「奥野研究室の紹介」を必ず読んでおいてください．https://hope.fun.ac.jp/course/view.php?id=300"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "デジタルアーカイブの閲覧・活用を支援するシステムに関する研究\n本学では，函館市中央図書館と協働して古写真・古地図・絵はがき・ポスターなどの高解像度画像を公開する「デジタル資料館」(http://archives.c.fun.ac.jp)，市立函館博物館と協働して博物館収蔵品を公開する「函館博物館デジタルアーカイブ」(http://hakohaku-archives.c.fun.ac.jp)，さらに道南地域の学芸員ネットワークと協働して文"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 15,
+        "endPage": 15,
+        "text": "※研究室訪問の前に，関連URL「奥野研究室の紹介」を必ず読んでおいてください．https://hope.fun.ac.jp/course/view.php?id=300"
+      }
+    ],
+    "candidateScore": 6.5898,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "http://",
+    "aliases": [
+      "HyperText Transfer Protocol"
+    ],
+    "description": "インターネット上の情報のやり取りに使うプロトコルです。研究室では資料やデータを共有する際に使用されます。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "デジタルアーカイブの閲覧・活用を支援するシステムに関する研究\n本学では，函館市中央図書館と協働して古写真・古地図・絵はがき・ポスターなどの高解像度画像を公開する「デジタル資料館」(http://archives."
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 27,
+        "endPage": 27,
+        "text": "http://tsuka-lab."
+      },
+      {
+        "teacher": "塚田浩二",
+        "startPage": 28,
+        "endPage": 28,
+        "text": "実際の卒研テーマ例:「消極性コミュニケーションを支援するウェアラブルディスプレイ（2024）」「HidEye:片目を隠す動作によるHMD 用インタラクション手法の提案（2024，修士）」「多様な学習状況をフィードバックするペン型デバイス（2023）」「習慣的なゴミ捨てを楽しく支援するゴミ箱型デバイス(2022)」http://mobiquitous."
+      }
+    ],
+    "candidateScore": 6.589,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "WHAT",
+    "aliases": [
+      "WHAT",
+      "What"
+    ],
+    "description": "特定の内容や状況について尋ねる疑問文の形態。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "イドネ・ビンセンゾウ(コース外)",
+        "startPage": 47,
+        "endPage": 47,
+        "text": "方法:さまざまな手法が適用可能です：a) ゲームベース学習環境のデザイン思考分析b) ゲームベース学習やゲーミフィケーションアプリの効果に関するデザイン実験c) シリアスゲームやゲーミフィケーション学習アプリ作成のためのResearch-through-Design 実践EXAMPLES: - What do people learn when playing urban simulation games?"
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 69,
+        "endPage": 69,
+        "text": "●物語知識とWHAT-IF 機能を用いた物語生成支援システムの研究（2018 年度）"
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 69,
+        "endPage": 69,
+        "text": "●物語知識とWHAT-IF 機能を用いた物語生成支援システムの研究（2018 年度）"
+      }
+    ],
+    "candidateScore": 6.5655,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "this",
+    "aliases": [
+      "これら",
+      "これ"
+    ],
+    "description": "このことを指す。研究では特定の対象や問題を指す場合がある。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "This analysis will then be used to help create a guide for creating engaging forum discussions."
+      },
+      {
+        "teacher": "ジョンソン・アンドリュー",
+        "startPage": 41,
+        "endPage": 41,
+        "text": "A challenge of this activity is the creation of specifically formatted summary graphs which report results from up to 1000 students from around the world, categorized by culture."
+      },
+      {
+        "teacher": "バゲンダ・ドミニク",
+        "startPage": 42,
+        "endPage": 42,
+        "text": "How can information systems help solve this problem?"
+      }
+    ],
+    "candidateScore": 6.5443,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "アーキテクチャ",
+    "aliases": [],
+    "description": "システムの構造や設計の全体像を指す。",
+    "status": "generated",
+    "confidence": 0.8,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "長崎健",
+        "startPage": 36,
+        "endPage": 36,
+        "text": "）このテーマは，画像処理以外でのハードウェア開発を対象に考えており，\n●柔軟性のあるアーキテクチャの検討"
+      },
+      {
+        "teacher": "長崎健",
+        "startPage": 36,
+        "endPage": 36,
+        "text": "）このテーマは，画像処理以外でのハードウェア開発を対象に考えており，\n●柔軟性のあるアーキテクチャの検討"
+      },
+      {
+        "teacher": "西沢俊広(コース外)",
+        "startPage": 49,
+        "endPage": 49,
+        "text": "さらに独立行政法人情報処理推進機構のデジタルアーキテクチャセンターに出向していた時に、ドローンの利活用社会システムのアーキテクチャ設計チームのリーダを担当しました。"
+      }
+    ],
+    "candidateScore": 6.5422,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "HRV",
+    "aliases": [
+      "hrv",
+      "hmv",
+      "heart rate variability"
+    ],
+    "description": "心拍変動を表す医学的指標です。スマートウォッチなどで測定され、ストレスや健康状態を評価するためのデータとして使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 101,
+        "endPage": 101,
+        "text": "Project 6スマートバイク、スマートウォッチ、ストレスモニタリングSmart Bike, Smartwatches, and Stress Monitoring本研究は、スマートウォッチから得られる心拍変動（HRV）やストレス指標をスマートバイクの運動負荷データと統合し、運動ストレスが心理的疲労に与える影響をモデル化します。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 101,
+        "endPage": 101,
+        "text": "Project 6スマートバイク、スマートウォッチ、ストレスモニタリングSmart Bike, Smartwatches, and Stress Monitoring本研究は、スマートウォッチから得られる心拍変動（HRV）やストレス指標をスマートバイクの運動負荷データと統合し、運動ストレスが心理的疲労に与える影響をモデル化します。"
+      },
+      {
+        "teacher": "リヴァーズ・ダミアン(コース外)",
+        "startPage": 101,
+        "endPage": 101,
+        "text": "Project 6スマートバイク、スマートウォッチ、ストレスモニタリングSmart Bike, Smartwatches, and Stress Monitoring本研究は、スマートウォッチから得られる心拍変動（HRV）やストレス指標をスマートバイクの運動負荷データと統合し、運動ストレスが心理的疲労に与える影響をモデル化します。"
+      }
+    ],
+    "candidateScore": 6.5385,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "卒業研究",
+    "aliases": [],
+    "description": "大学で行われる最終的な研究活動で、研究室でのテーマを選定して実施する。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石尾隆",
+        "startPage": 3,
+        "endPage": 3,
+        "text": "テーマは毎年変わるため、参加を確約することはできませんが、興味がある人には、共同研究の内容を卒業研究として設定することも可能です。"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "このテーマに関連する研究室のこれまでの卒業研究/大学院研究テーマの例:\n・観光客の嗜好と疲労に基づいた観光スケジューリングシステムの開発・フードツーリズムのための穴場飲食店の推薦・顧客属性別の高級旅館DM 自動生成システムの開発・GTFS を用いた設置者自身でカスタマイズ可能なバスサイネージシステムの構築・フードツーリズムのための旬の食材と地元食材の使用を考慮した飲食店推薦・バス乗車前の停留所間移動推薦システムの提案・Web 上の飲食店"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 15,
+        "endPage": 15,
+        "text": "このテーマに関連する研究室のこれまでの卒業研究/大学院研究テーマの例:\n・博物館におけるロケーションベース型AR を用いた鑑賞支援システムの提案・地方史統計史料とデジタルアーカイブを活用した新たな発見を促すシステムの構築（情報デザイン）・「南北海道の文化財」を活用した地域学習支援システムの構築・画像とメタデータの類似性に基づく歴史資料探索支援システムの構築・ロケーションベース型AR を活用した博物館における鑑賞支援システムの構築・LOD"
+      }
+    ],
+    "candidateScore": 6.5237,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "リアルタイム",
+    "aliases": [],
+    "description": "即座に反映される状態を指す。研究では、術中の状況を瞬時に分析し、医師の判断を支援するシステムに使われる。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 17,
+        "endPage": 17,
+        "text": "このAI は、術中の状況をリアルタイムで把握し、熟練医に近い判断や助言を提示できる支援システムを目指す。"
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 17,
+        "endPage": 17,
+        "text": "このAI は、術中の状況をリアルタイムで把握し、熟練医に近い判断や助言を提示できる支援システムを目指す。"
+      },
+      {
+        "teacher": "佐藤生馬",
+        "startPage": 17,
+        "endPage": 17,
+        "text": "これによりAI が「熟練医ならどう判断するか」をリアルタイムに推定。"
+      }
+    ],
+    "candidateScore": 6.521,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "API",
+    "aliases": [
+      "api",
+      "Web API"
+    ],
+    "description": "アプリケーション間でデータをやり取りするためのインターフェースです。研究では、観光情報やPOIデータにアクセスするためのAPIを活用しています。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "奥野拓\n観光行動を支援するアプリケーションに関する研究\n本研究では，Web API，オープンデータ，SNS など，現在利用可能な多様な情報源や技術を活用し，観光客にとって満足度の高い観光体験を実現するためのアプリケーション／システムを構築します．"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "奥野拓\n観光行動を支援するアプリケーションに関する研究\n本研究では，Web API，オープンデータ，SNS など，現在利用可能な多様な情報源や技術を活用し，観光客にとって満足度の高い観光体験を実現するためのアプリケーション／システムを構築します．"
+      },
+      {
+        "teacher": "フランク・イアン(コース外)",
+        "startPage": 77,
+        "endPage": 77,
+        "text": "These games a backend called “Lightship” that includes an API giving access to points of interest (POI)around the world."
+      }
+    ],
+    "candidateScore": 6.5155,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "gps",
+    "aliases": [
+      "gps",
+      "global positioning system"
+    ],
+    "description": "GPSは地球周辺の衛星から位置情報を受信して座標を算出する技術です。研究ではスマートフォンや健康サービスに応用されることが示されています。",
+    "status": "generated",
+    "confidence": 0.9,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "現在、マイナンバーカードを活用したパーソナルヘルスレコード（PHR）サービスが注目され、特に最近のスマートフォンには加速度センサ、GPS センサなどが組み込まれ、各種サービスに利用されている。"
+      },
+      {
+        "teacher": "石榑康雄",
+        "startPage": 5,
+        "endPage": 5,
+        "text": "現在、マイナンバーカードを活用したパーソナルヘルスレコード（PHR）サービスが注目され、特に最近のスマートフォンには加速度センサ、GPS センサなどが組み込まれ、各種サービスに利用されている。"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 24,
+        "endPage": 24,
+        "text": "屋外での位置情報計測技術としてはGPS（Global Positioning Systems）が有名ですが，屋内環境においても，Wi-Fi やビーコンなど様々な位置計測技術が開発・普及しています．"
+      }
+    ],
+    "candidateScore": 6.5155,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "ITS",
+    "aliases": [
+      "ITS",
+      "Intelligent Transport System"
+    ],
+    "description": "高度交通システムは、交通を効率化する技術の集積です。研究では、センサや通信技術を用いた交通管理や、車両の自動制御に使われます。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "石田繁巳",
+        "startPage": 7,
+        "endPage": 7,
+        "text": "キーワード: 無線通信、音響センシング、無線（Wi-Fi）センシング、ITS（Intelligent Transport System: 高度交通システム）、行動変容、ユビキタスコンピューティング、センサネットワーク"
+      },
+      {
+        "teacher": "角薫(コース外)",
+        "startPage": 68,
+        "endPage": 68,
+        "text": "【研究テーマの例】：\n●生体情報を用いた難易度を自動的に調整するゲームの研究（2022 年度）\n●プログラミング教育における感情モデリングとフィードバックの研究（2019 年度）※国際会議ITS2019Best Full Paper 受賞"
+      }
+    ],
+    "candidateScore": 6.5155,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "情報システム",
+    "aliases": [
+      "情報システム"
+    ],
+    "description": "情報システムは、情報の収集、処理、保存、利用を目的としたシステムです。研究室では、セキュリティや分散システムの理解が重要です。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "安全で信頼できるネットワークシステムの研究\n情報システムを構築するには、セキュリティの確保や分散システムの振る舞いの理解が必要です。"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "キーワード：センサ，IoT（Internet of Things），参加型センシング，センサネットワーク，機械学習研究トピック：(1) モバイルセンシング技術（プローブ情報システム，参加型センシング）と応用システム(2)スマート交通システム，モビリティサービスのためのセンシング技術(3) スマートシティのためのセンシング技術(4) 実世界センシングデータを活用した応用システム"
+      },
+      {
+        "teacher": "寺沢憲吾",
+        "startPage": 30,
+        "endPage": 30,
+        "text": "文書画像に対する情報システム\n本研究室は国文学研究資料館や国立国語研究所、中京大学人工知能高等研究所、社会科学研究所等と協力関係にあり、大量に蓄えられた文書画像データベースを対象に、情報技術を用いた内容解析や、利便性向上のためのシステム開発に取り組んでいます。"
+      }
+    ],
+    "candidateScore": 6.4925,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "web",
+    "aliases": [
+      "ウェブ",
+      "ウェブサイト"
+    ],
+    "description": "インターネット上の情報やサービスを提供するための技術やシステム。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "稲村浩",
+        "startPage": 13,
+        "endPage": 13,
+        "text": "[卒研テーマ例] 日常的な家電操作による人物識別のためのマウス操作による検討ラベンダー圃場での利用に向けた植物病害自動検出手法オムニマイクロフォンアレイを用いた屋内測位システムの検討混雑環境歩行時における他者との衝突回避のための周辺歩行者の行動予測手法ブラウザのWeb ページ閲覧履歴に基づくスマートフォン端末向け画像認証方式の検討ドアの開放動作に組み込む本人認証手法YOSAKOI ソーラン技能向上のための動作分析手法の研究[これ以外にも"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "奥野拓\n観光行動を支援するアプリケーションに関する研究\n本研究では，Web API，オープンデータ，SNS など，現在利用可能な多様な情報源や技術を活用し，観光客にとって満足度の高い観光体験を実現するためのアプリケーション／システムを構築します．"
+      },
+      {
+        "teacher": "奥野拓",
+        "startPage": 14,
+        "endPage": 14,
+        "text": "このテーマに関連する研究室のこれまでの卒業研究/大学院研究テーマの例:\n・観光客の嗜好と疲労に基づいた観光スケジューリングシステムの開発・フードツーリズムのための穴場飲食店の推薦・顧客属性別の高級旅館DM 自動生成システムの開発・GTFS を用いた設置者自身でカスタマイズ可能なバスサイネージシステムの構築・フードツーリズムのための旬の食材と地元食材の使用を考慮した飲食店推薦・バス乗車前の停留所間移動推薦システムの提案・Web 上の飲食店"
+      }
+    ],
+    "candidateScore": 6.476,
+    "generatorModel": "Qwen/Qwen3-4B"
+  },
+  {
+    "term": "モバイル",
+    "aliases": [
+      "モバイルコンピューティング",
+      "モバイルネットワーク"
+    ],
+    "description": "携帯電話やスマートフォンなどの移動可能なデバイスを指す。研究では、セキュリティやネットワークの設計に使われる。",
+    "status": "generated",
+    "confidence": 0.95,
+    "needsReview": false,
+    "sourceContexts": [
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "ざっくりと、セキュリティ、モバイルコンピューティングに興味のある方、大学院進学を検討している方、歓迎します。"
+      },
+      {
+        "teacher": "稲村浩",
+        "startPage": 12,
+        "endPage": 12,
+        "text": "キーワード：ネットワークセキュリティ、省電力、自律分散、モバイルネットワーク"
+      },
+      {
+        "teacher": "白石陽",
+        "startPage": 22,
+        "endPage": 22,
+        "text": "・ユビキタスコンピューティング分野，モバイルコンピューティング分野に興味のある学生・交通システム，モビリティ，ナビゲーション，自動運転に興味のある学生・センサ技術，IoT技術，位置情報技術，ウェアラブルデバイスに興味のある学生・AI 技術，AI 応用，データサイエンス（データ分析，可視化）に興味のある学生・大学院進学を考えている学生・世の中の役に立つ技術に関わりたい学生・新しいものを作りたいと考えている学生"
+      }
+    ],
+    "candidateScore": 6.4737,
+    "generatorModel": "Qwen/Qwen3-4B"
+  }
+]
